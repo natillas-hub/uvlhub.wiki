@@ -2,4 +2,4 @@ Cuando uno o varios miembros del equipo realicen una _pull request_ desde su ram
 
 En el momento que no haya cambios solicitados, la _pull request_ se aceptará al llegar a cierto número de aprobaciones por miembros ajenos a los cambios efectuados.
 
-Para el nombre de la _pull request_ se usará el propuesto por GitHub, en caso de querer añadir algún tipo adicional de información se podrá extender el nombre de la siguiente forma “<nombre propuesto> - **DETALLES**”, donde **DETALLES **será una explicación breve en inglés iniciando con letra mayúscula. El uso de una buena descripción siempre es agradecido.
+Para el nombre de la _pull request_ se usará el propuesto por GitHub, en caso de querer añadir algún tipo adicional de información se podrá extender el nombre de la siguiente forma “<nombre propuesto> - **DETALLES**”, donde **DETALLES** será una explicación breve en inglés iniciando con letra mayúscula. El uso de una buena descripción siempre es agradecido.
