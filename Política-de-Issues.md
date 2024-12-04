@@ -6,6 +6,8 @@ Los títulos de las Issues deberán seguir la estructura ‘TIPO: TAREA’ donde
    * FIX: Para correcciones de errores de features previamente realizadas.
    * DOCS: Para subidas o actualizaciones de documentos del repositorio.
 
+<hr>
+
 **TAREA** será una corta frase escrita en inglés con las siguientes directrices:
 No usar puntos finales ni suspensivos al final del título.
 
