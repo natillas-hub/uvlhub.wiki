@@ -1,5 +1,3 @@
-# Sidebar
-
 - [Home](https://github.com/natillas-hub/uvlhub/wiki)
 
 ## Políticas
