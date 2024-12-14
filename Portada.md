@@ -1,5 +1,5 @@
 <div class="markdown-heading"><h1 class="heading-element">natillas-hub</h1></div><ul>
-<li>Grupo 2</li>
+<li>Grupo 2 (mañana)</li>
 <li>Curso escolar: 2024/2025</li>
 <li>Asignatura: Evolución y gestión de la configuración</li></ul>
 
