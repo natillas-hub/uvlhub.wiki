@@ -1,8 +1,8 @@
-<div class="markdown-heading"><h1 class="heading-element">natillas-hub</h1>
+<div class="markdown-heading"><h1 class="heading-element">natillas-hub</h1></div><ul>
 <li>Grupo 2</li>
 <li>Curso escolar: 2024/2025</li>
-<li>Asignatura: Evolución y gestión de la configuración</li>
-</ul>
+<li>Asignatura: Evolución y gestión de la configuración</li></ul>
+
 <div class="markdown-heading"><h2 class="heading-element">Miembros del 
 equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto</h2></div>
 
