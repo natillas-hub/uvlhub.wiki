@@ -11,9 +11,9 @@ equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto</h2></div>
 |García Lama, Gonzalo | 9|
 |García Lergo, Horacio | 9|
 |García Ortiz, Carlos | 10|
-|González Ganfornina, Joaquín | [1-10]|
-|Molina García, Rafael | [1-10]|
-|Vargas Muñiz, Alejandro | [1-10]|
+|González Ganfornina, Joaquín | 8|
+|Molina García, Rafael | 7|
+|Vargas Muñiz, Alejandro | 8|
 
 <div class="markdown-heading"><h2 class="heading-element">Enlaces de interés:</h2></div><ul>
 <li><a href="https://github.com/natillas-hub/uvlhub">repositorio de código</a></li>
