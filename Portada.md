@@ -16,7 +16,7 @@ equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto</h2></div>
 |Vargas Muñiz, Alejandro | 8|
 
 <div class="markdown-heading"><h2 class="heading-element">Enlaces de interés:</h2></div><ul>
-<li><a href="https://github.com/natillas-hub/uvlhub">repositorio de código</a></li>
-<li><a href="https://natillashub.onrender.com/" rel="nofollow">sistema desplegado</a></li>
+<li><a href="https://github.com/natillas-hub/uvlhub">Repositorio de código</a></li>
+<li><a href="https://natillashub.onrender.com/" rel="nofollow">Sistema desplegado</a></li>
 <li><a href="https://hdvirtual.us.es/discovirt/index.php/s/J9SqRFPyH3EjjNC" rel="nofollow">Acta fundacional</a></li>
 </ul>
