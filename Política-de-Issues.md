@@ -18,19 +18,19 @@ La documentación y los workflows se subirán o modificarán directamente a main
 <hr>
 Además, se hará uso de etiquetado para categorizar estas Issues y para asignarles prioridades y señalizar las estimaciones de carga de trabajo. Estas son:
 
-· Para marcar el tipo de tarea:
-code ⇒ Involucra hacer código
-enhancement ⇒ Se aplica una mejora a un código existente
-fix ⇒ Se solicita un arreglo de un código existente
-test ⇒ Involucra realizar tests
-documentation ⇒ Involucra subida de documentación
+* ### Para marcar el tipo de tarea:
+   * **code ⇒** Involucra hacer código
+   * **enhancement ⇒** Se aplica una mejora a un código existente
+   * **fix ⇒** Se solicita un arreglo de un código existente
+   * **test ⇒** Involucra realizar tests
+   * **documentation ⇒** Involucra subida de documentación
 
-· Para marcar la carga de trabajo (de mayor a menor):
-Complexity: High 🔼
-Complexity: Medium ▶️ 
-Complexity: Low 🔽
+* ### Para marcar la carga de trabajo (de mayor a menor):
+   * **Complexity: High 🔼**
+   * **Complexity: Medium ▶️**
+   * **Complexity: Low 🔽**
 
-· Para marcar la urgencia (de mayor a menor):
-Priority: High ⚠️
-Priority: Medium
-Priority: Low
+* ### Para marcar la urgencia (de mayor a menor):
+   * **Priority: High ⚠️**
+   * **Priority: Medium**
+   * **Priority: Low**
