@@ -14,11 +14,11 @@ equipo:</h2><ul>
 
 Resumen de total de reuniones empleadas en el equipo
 
-- Total de reuniones: TR
-- Total de reuniones presenciales: TRP
-- Total de reuniones virtuales: TRV
-- Total de tiempo empleado en reuniones presenciales: TTRP
-- Total de tiempo empleado en reuniones virtuales: TTRP
+- Total de reuniones: 9
+- Total de reuniones presenciales: 2
+- Total de reuniones virtuales: 7
+- Total de tiempo empleado en reuniones presenciales: 3 horas
+- Total de tiempo empleado en reuniones virtuales: 11 horas
 
 
 # Lista de Actas
