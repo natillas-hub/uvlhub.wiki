@@ -1,0 +1,21 @@
+<div class="markdown-heading"><h1 class="heading-element">natillas-hub</h1>
+<li>Grupo 2</li>
+<li>Curso escolar: 2024/2025</li>
+<li>Asignatura: Evolución y gestión de la configuración</li>
+</ul>
+<div class="markdown-heading"><h2 class="heading-element">Miembros del 
+equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto</h2></div>
+
+|Miembro | Implicación|
+|----------------- | --------|
+|García Lama, Gonzalo | 9|
+|García Lergo, Horacio | 9|
+|García Ortiz, Carlos | 10|
+|González Ganfornina, Joaquín | [1-10]|
+|Molina García, Rafael | [1-10]|
+|Vargas Muñiz, Alejandro | [1-10]|
+
+<div class="markdown-heading"><h2 class="heading-element">Enlaces de interés:</h2></div><ul>
+<li><a href="https://github.com/natillas-hub/uvlhub">repositorio de código</a></li>
+<li><a href="https://natillashub.onrender.com/" rel="nofollow">sistema desplegado</a></li>
+</ul>
