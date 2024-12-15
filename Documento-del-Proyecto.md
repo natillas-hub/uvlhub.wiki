@@ -76,6 +76,7 @@ Una vez instalado el Visual Studio Code con sus correspondientes extensiones y d
   - Generar par de claves SSH: ssh-keygen -t rsa -b 4096
 
   - Visualizar clave pública y copiar: cd ~/.ssh 
+
 cat id_rsa.pub
 
   - Guardar clave pública en GitHub.
@@ -100,6 +101,7 @@ Por otro lado, para lanzar los tests de Selenium se procede de la siguiente mane
   - chmod +x chromedriver.
 
 Estos chromedrivers se encuentran alojados en las profundidades de la carpeta .wdm, es decir, debes visualizar los archivos ocultos para encontrarlos.
+
 Por último, en cuanto a la documentación, se ha procedido de dos formas:
   
   - Se ha empleado la Wiki perteneciente al repositorio de GitHub para subir la principal documentación.
