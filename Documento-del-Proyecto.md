@@ -43,7 +43,7 @@ En cuanto a Integración Continua, además de los workflows originales, se añad
 En cuanto a los workflows de despliegue y construcción, se crearon el de desplegar el proyecto en Render y el de subida de imagen a DockerHub.
 
 
-Se han realizado los siguientes Working Items:
+Durante el desarrollo del proyecto, se han realizado los siguientes Working Items:
 - Staging area
 - Advanced filtering
 - Create Fakenodo
