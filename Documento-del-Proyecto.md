@@ -95,7 +95,7 @@ docker compose -f docker/docker-compose.prod.yml up -d
   - Mediante Vagrant: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/installation_with_vagrant
 IMPORTANTE: Para un correcto funcionamiento con Docker o Vagrant, es necesario parar MariaDB con el siguiente comando: systemctl stop mariadb. En caso de que después de esto, se pretenda emplear Flask, es necesario volver a poner en marcha MariaDB, mediante el uso del siguiente comando: systemctl start mariadb.
 
-Por otro lado, para lanzar los tests de Selenium se procede de la siguiente manera:
+Por otro lado, para que sea posible lanzar los tests de Selenium es necesario primero:
 
   - Instalar chrome.
   - chmod +x chromedriver.
