@@ -81,6 +81,7 @@ cat id_rsa.pub
   - Guardar clave pública en GitHub.
 Una vez llevada a cabo toda la configuración correspondiente a Git, se procede a la clonación del repositorio.
 Cuando ya está todo configurado correctamente y el repositorio clonado se puede probar a lanzar la aplicación.
+
 Se presentan 3 formas de lanzar la aplicación:
 
   - Mediante Flask: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/manual_installation
