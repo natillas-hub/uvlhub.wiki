@@ -12,4 +12,4 @@ Una vez implementada dicha issue se creará una nueva de tipo TEST para la reali
 # Gestión de otros cambios
 Cuando haya que realizar otro cambio en el proyecto diferente a un _Working Item_, como por ejemplo integrar un _workflow_, se creará una issue del tipo correspondiente y se le asignará a algún miembro del equipo para su desarrollo.
 
-El seguimiento de los Working Items se realizará mediante las plantillas del [documento de registros]().
+El seguimiento de los Working Items se realizará mediante las plantillas del [documento de Registros](https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE).
