@@ -26,7 +26,32 @@ TOTAL | 272 | 80 | 6863 | 100 | 18 | 7
 </ul>
 
 <div class="markdown-heading"><h2 class="heading-element">Resumen ejecutivo (800 palabras aproximadamente)</h2></div>
-<p>Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:</p>
+<p>La presente sección contendrá información relevante sobre la ejecución del proyecto. En esta sección se describirá el trabajo realizado por el grupo, así como las decisiones que se han tomado para llevarlo a cabo.
+
+Primero, debemos hablar de la documentación relevante que se ha realizado para la gestión del proyecto. Dicha documentación ha sido creada por el grupo, y se ha seguido su contenido durante el desarrollo del proyecto.
+
+Primero, se creó el Acta Fundacional, donde encontramos información relevante sobre el proyecto, como el nombre del proyecto, sus integrantes, el objetivo del mismo, los recursos utilizados y los acuerdos del equipo. Además, se define un apartado de gestión de conflictos por si los miembros del grupo no cumplen con su trabajo.
+
+Para la gestión del código, se idearon una política de Issues, una política de ramas, una política de revisión de pull requests y una política de commits. Además de esto, en dicho documento, se contempla la gestión de cambios y la gestión de incidencias y se definen brevemente los workflows usados para integración continua. Finalmente, en este documento se explica resumidamente cómo desplegar el proyecto.
+
+También se elaboró un diario de grupo, en el que se describen las decisiones importantes y la información relevante de las reuniones del realizadas.
+
+Finalmente, se creó un documento de registros, en el que se incluye información relevante sobre los Working Items, como su nivel de prioridad, los asignados para dicho Working Item y notas del desarrollo. En este documento, también se incluye información sobre los tests realizados por cada uno de los miembros del grupo y sobre las incidencias ocurridas durante el desarrollo del proyecto.
+
+En cuanto a Integración Continua, además de los workflows originales, se añadió el workflow "Upload coverage test results to Coveralls". Este workflow se encarga de que cuando se realiza una pull request lanza todos los tests con pytest y sube los datos del coverage a coverall, mostrándonos además si ha subido o bajado.
+
+En cuanto a los workflows de despliegue y construcción, se crearon el de desplegar el proyecto en Render y el de subida de imagen a DockerHub.
+
+
+Se han realizado los siguientes Working Items:
+- Staging area
+- Advanced filtering
+- Create Fakenodo
+- Download all
+- Download in different formats
+- View user profile
+- Remember my password
+Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la "Gestión de incidencias".</p>
 
 <div class="markdown-heading"><h2 class="heading-element">Descripción del sistema (1.500 palabras aproximadamente)</h2></div>
 <p>Se explicará el sistema desarrollado desde un punto de vista funcional y 
