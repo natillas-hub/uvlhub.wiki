@@ -72,27 +72,36 @@ cambio en producción. Los detalles de cómo hacer el cambio vendrán en el
 <p>En primer lugar, cabe destacar que el intérprete empleado por todos los miembros del equipo para el desarrollo del proyecto es Visual Studio Code, haciendo uso de las extensiones recomendadas en clase, como por ejemplo, Flake8, que revisa el código en busca de errores y proporciona guías de estilo. Además, se han instalado todas las dependencias necesarias para su correcto funcionamiento.
 Por otro lado, para la creación del repositorio se ha hecho uso de GitHub. Para ello, se creó una organización bajo el nombre de natillas-hub y se realizó un fork del repositorio original de uvlhub que se proporciona en la asignatura. Posteriormente, una vez hecho el fork, se eliminó el historial de commits usando una rama huérfana y se establecieron los siguientes workflows iniciales: codacy.yml, commits.yml, lint.yml, render.yml, tests.yml. Finalmente, en cuanto a la creación del repositorio, se procedió a la creación de la rama develop.
 Una vez instalado el Visual Studio Code con sus correspondientes extensiones y dependencias y creado el repositorio en GitHub, se instala Git. Para que funciona de manera correcta es necesario que se configure con el mismo correo que aparece en la cuenta de GitHub del miembro y con un nombre de usuario que también debe coincidir con el nombre de usuario de GitHub. Posteriormente, se procede a la configuración de las claves SSH de la siguiente manera: 
-Generar par de claves SSH: ssh-keygen -t rsa -b 4096
-Visualizar clave pública y copiar: cd ~/.ssh 
+
+  - Generar par de claves SSH: ssh-keygen -t rsa -b 4096
+
+  - Visualizar clave pública y copiar: cd ~/.ssh 
 cat id_rsa.pub
-Guardar clave pública en GitHub.
+
+  - Guardar clave pública en GitHub.
 Una vez llevada a cabo toda la configuración correspondiente a Git, se procede a la clonación del repositorio.
 Cuando ya está todo configurado correctamente y el repositorio clonado se puede probar a lanzar la aplicación.
 Se presentan 3 formas de lanzar la aplicación:
-Mediante Flask: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/manual_installation
-Mediante Docker: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/installation_with_docker
+
+  - Mediante Flask: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/manual_installation
+
+  - Mediante Docker: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/installation_with_docker
 IMPORTANTE: Cuando se lanza Docker con la imagen de producción subida al perfil de DockerHub, en lugar de lanzarlo con dev tal como se indica en el manual, hay que lanzarlo con prod, quedando el comando de la siguiente manera: 
 docker compose -f docker/docker-compose.prod.yml up -d
-Mediante Vagrant: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/installation_with_vagrant
+
+  - Mediante Vagrant: para la instalación y puesta en marcha se siguen los pasos que se indican en el siguiente manual: https://docs.uvlhub.io/installation/installation_with_vagrant
 IMPORTANTE: Para un correcto funcionamiento con Docker o Vagrant, es necesario parar MariaDB con el siguiente comando: systemctl stop mariadb. En caso de que después de esto, se pretenda emplear Flask, es necesario volver a poner en marcha MariaDB, mediante el uso del siguiente comando: systemctl start mariadb.
 
 Por otro lado, para lanzar los tests de Selenium se procede de la siguiente manera:
-Instalar chrome.
-chmod +x chromedriver.
+
+  - Instalar chrome.
+  - chmod +x chromedriver.
+
 Estos chromedrivers se encuentran alojados en las profundidades de la carpeta .wdm, es decir, debes visualizar los archivos ocultos para encontrarlos.
 Por último, en cuanto a la documentación, se ha procedido de dos formas:
-Se ha empleado la Wiki perteneciente al repositorio de GitHub para subir la principal documentación.
-Los documentos adicionales se han subido a HDVirtual y se han mencionado en la propia Wiki.
+  
+  - Se ha empleado la Wiki perteneciente al repositorio de GitHub para subir la principal documentación.
+  - Los documentos adicionales se han subido a HDVirtual y se han mencionado en la propia Wiki.
 
 </p>
 
