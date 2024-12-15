@@ -28,21 +28,21 @@ TOTAL | 272 | 80 | 6863 | 100 | 18 | 7
 <div class="markdown-heading"><h2 class="heading-element">Resumen ejecutivo (800 palabras aproximadamente)</h2></div>
 <p>Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:</p>
 
-<div class="markdown-heading"><h3 class="heading-element">Descripción del sistema (1.500 palabras aproximadamente)</h3></div>
+<div class="markdown-heading"><h2 class="heading-element">Descripción del sistema (1.500 palabras aproximadamente)</h2></div>
 <p>Se explicará el sistema desarrollado desde un punto de vista funcional y 
 arquitectónico. Se hará una descripción tanto funcional como técnica de 
 sus componentes y su relación con el resto de subsistemas. Habrá una 
 sección que enumere explícitamente cuáles son los cambios que se han 
 desarrollado para el proyecto.</p>
 
-<div class="markdown-heading"><h3 class="heading-element">Visión global del proceso de desarrollo (1.500 palabras aproximadamente)</h3></div>
+<div class="markdown-heading"><h2 class="heading-element">Visión global del proceso de desarrollo (1.500 palabras aproximadamente)</h2></div>
 <p>Debe dar una visión general del proceso que ha seguido enlazándolo con las 
 herramientas que ha utilizado. Ponga un ejemplo de un cambio que se 
 proponga al sistema y cómo abordaría todo el ciclo hasta tener ese 
 cambio en producción. Los detalles de cómo hacer el cambio vendrán en el
  apartado correspondiente.</p>
 
-<div class="markdown-heading"><h3 class="heading-element">Entorno de desarrollo (800 palabras aproximadamente)</h3></div>
+<div class="markdown-heading"><h2 class="heading-element">Entorno de desarrollo (800 palabras aproximadamente)</h2></div>
 <p>Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las 
 versiones usadas y qué pasos hay que seguir para instalar tanto su 
 sistema como los subsistemas relacionados para hacer funcionar el 
