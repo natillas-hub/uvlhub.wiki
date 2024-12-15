@@ -104,7 +104,7 @@ rosemary test MODULO   # donde MODULO, es el módulo al que pertenezcan los test
 - Por último, se cierra la Issue en GitHub y se actualiza el documento de <a href="">Registros</a> marcando el WI como closed y rellenando con información y anotaciones sobre el desarrollo, en caso de haber encontrado algún problema u obstáculo también se deberá dejar constancia sobre el mismo y explicar qué decisiones se han tomado al respecto. 
 </p>
 
-<div class="markdown-heading"><h3 class="heading-element">Conclusiones y trabajo futuro</h3></div>
+<div class="markdown-heading"><h2 class="heading-element">Conclusiones y trabajo futuro</h2></div>
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las 
 mejoras que se proponen para el futuro (curso siguiente) y que no han 
 sido desarrolladas en el sistema que se entrega
