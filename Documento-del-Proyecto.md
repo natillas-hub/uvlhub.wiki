@@ -51,6 +51,7 @@ Se han realizado los siguientes Working Items:
 - Download in different formats
 - View user profile
 - Remember my password
+
 Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la "Gestión de incidencias".</p>
 
 <div class="markdown-heading"><h2 class="heading-element">Descripción del sistema (1.500 palabras aproximadamente)</h2></div>
