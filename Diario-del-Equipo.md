@@ -131,3 +131,11 @@ Se ha detectado un par de fallos en tests de selenium de “Download all (M)” 
 - **Acuerdo 2024-12-14:**
 
 Hemos decidido añadir un último workflow que suba la imagen docker del proyecto a dockerhub. Alejandro se encargará de esta implementación
+
+## ACTA 2024-10
+    
+**Asistentes:** Alejandro, Carlos, Rafael, Horacio<br><br>
+### Acuerdos tomados:
+- **Acuerdo 2024-12-15:**
+
+Nos propusimos enviar finalmente todo el trabajo de develop a main, para finalizar la entrega con una última release. Sin embargo la subida de imagen a docker hub dio un fallo, que trás analizar la incidencia descubrimos que era por un pequeño error de falta de carácteres en el archivo. Alejandro se encargo de arreglar la incidencia en pocos minutos, y la imagen se subio junto con una release
