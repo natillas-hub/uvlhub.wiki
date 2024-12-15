@@ -13,7 +13,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item
 [Vargas Muñiz, Alejandro](https://github.com/alevarmun1)</li>| 40 | 12 | 737 | 12 | [#2](https://github.com/natillas-hub/uvlhub/issues/2), [#4](https://github.com/natillas-hub/uvlhub/issues/4), [#23](https://github.com/natillas-hub/uvlhub/issues/23), [#32](https://github.com/natillas-hub/uvlhub/issues/32), [#38](https://github.com/natillas-hub/uvlhub/issues/38), [#41](https://github.com/natillas-hub/uvlhub/issues/41)| View user Profile, Download All
 TOTAL | 272 | 80 | 6863 | 100 | 18 | 7
 
-<p>⚠️ <b>Para acceder a un listado más detallado de los tests que ha realizado cada miembro del equipo hacer click <a href="">aquí</a></b></p><br>
+<p>⚠️ <b>Para acceder a un listado más detallado de los _Working Items_, _Tests_ e Incidencias que ha realizado cada miembro del equipo hacer click aquí: <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Documento de Registros</a></b></p><br>
 
 <p>La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:</p>
 <ul>
@@ -53,7 +53,7 @@ aquí.</p>
 <div class="markdown-heading"><h2 class="heading-element">Ejercicio de propuesta de cambio</h2></div>
 <p>Supongamos un caso práctico con el siguiente enunciado:<br>
 <b>· Tras una reunión, se decide ampliar el proyecto dos semanas antes de la entrega final del M3 y añadir el Working Item <a href="https://github.com/diverso-lab/uvlhub/issues/31">Anonymize dataset (L)</a> y se decide asignar al compañero A su implementación y, al usuario B, los tests unitarios correspondientes. Asumimos que ambos usuarios tienen ya instalado y configurado el repositorio dentro de la rama develop.</b></p>
-<p>- Lo primero sería ir al apartado de la wiki <a href="https://github.com/natillas-hub/uvlhub/wiki/Diario-del-Equipo">Diario del Equipo</a> y añadir el acta de dicha reunión, donde se añaden los detalles de esta decisión. Además, se añadirá una tabla para dicho WI en el documento de <a href="">Registros</a>. Una vez esté todo bien documentado, se creará la Issue #XX en GitHub siguiendo las indicaciones estipuladas en la <a href="https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Issues">Política de Issues</a> y se le asignará a los miembros A y B del equipo, añadiendo también información de lo que se necesita realizar, el milestone correspondiente (M3) y etiquetas correspondientes que categoricen el trabajo. En este caso se escogerían:<ul>
+<p>- Lo primero sería ir al apartado de la wiki <a href="https://github.com/natillas-hub/uvlhub/wiki/Diario-del-Equipo">Diario del Equipo</a> y añadir el acta de dicha reunión, donde se añaden los detalles de esta decisión. Además, se añadirá una tabla para dicho WI en el documento de <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Registros</a>. Una vez esté todo bien documentado, se creará la Issue #XX en GitHub siguiendo las indicaciones estipuladas en la <a href="https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Issues">Política de Issues</a> y se le asignará a los miembros A y B del equipo, añadiendo también información de lo que se necesita realizar, el milestone correspondiente (M3) y etiquetas correspondientes que categoricen el trabajo. En este caso se escogerían:<ul>
 <li><b>code ⇒</b> dado que involucra código</li>
 <li><b>Priority: High ⇒</b> ya que nos encontramos cerca de la entrega y no quedan más Issues por hacer</li>
 <li><b>Complexity: Low ⇒</b> ya que se evaluó como tarea con baja carga de trabajo</li>
@@ -101,7 +101,7 @@ flask run --host=0.0.0.0 --reload --debug
 rosemary test MODULO   # donde MODULO, es el módulo al que pertenezcan los tests
 ```
 - El compañero C vuelve a la pull request en GitHub, la marca como revisada y añade un comentario si lo encuentra necesario. Revisa que todo esté correcto y hacer merge de la pull request.<br>
-- Por último, se cierra la Issue en GitHub y se actualiza el documento de <a href="">Registros</a> marcando el WI como closed y rellenando con información y anotaciones sobre el desarrollo, en caso de haber encontrado algún problema u obstáculo también se deberá dejar constancia sobre el mismo y explicar qué decisiones se han tomado al respecto. 
+- Por último, se cierra la Issue en GitHub y se actualiza el documento de <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Registros</a> marcando el WI como closed y rellenando con información y anotaciones sobre el desarrollo, en caso de haber encontrado algún problema u obstáculo también se deberá dejar constancia sobre el mismo y explicar qué decisiones se han tomado al respecto. 
 </p>
 
 <div class="markdown-heading"><h2 class="heading-element">Conclusiones y trabajo futuro</h2></div>
