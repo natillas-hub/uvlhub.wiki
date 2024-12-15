@@ -32,7 +32,7 @@ Primero, debemos hablar de la documentación relevante que se ha realizado para 
 
 Primero, se creó el Acta Fundacional, donde encontramos información relevante sobre el proyecto, como el nombre del proyecto, sus integrantes, el objetivo del mismo, los recursos utilizados y los acuerdos del equipo. Además, se define un apartado de gestión de conflictos por si los miembros del grupo no cumplen con su trabajo.
 
-Para la gestión del código, se idearon una política de Issues, una política de ramas, una política de revisión de pull requests y una política de commits. Además de esto, en dicho documento, se contempla la gestión de cambios y la gestión de incidencias y se definen brevemente los workflows usados para integración continua. Finalmente, en este documento se explica resumidamente cómo desplegar el proyecto.
+Para la gestión del código, se idearon una política de Issues, una política de ramas, una política de revisión de pull requests y una política de commits. Además de esto, se contempló la gestión de cambios y la gestión de incidencias y se definieron brevemente los workflows usados para integración continua.
 
 También se elaboró un diario de grupo, en el que se describen las decisiones importantes y la información relevante de las reuniones del realizadas.
 
