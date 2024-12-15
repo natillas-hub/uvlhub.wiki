@@ -13,7 +13,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item
 [Vargas Muñiz, Alejandro](https://github.com/alevarmun1)</li>| 40 | 12 | 737 | 12 | [#2](https://github.com/natillas-hub/uvlhub/issues/2), [#4](https://github.com/natillas-hub/uvlhub/issues/4), [#23](https://github.com/natillas-hub/uvlhub/issues/23), [#32](https://github.com/natillas-hub/uvlhub/issues/32), [#38](https://github.com/natillas-hub/uvlhub/issues/38), [#41](https://github.com/natillas-hub/uvlhub/issues/41)| View user Profile, Download All
 TOTAL | 272 | 80 | 6863 | 100 | 18 | 7
 
-<p>⚠️ <b>Para acceder a un listado más detallado de los _Working Items_, _Tests_ e Incidencias que ha realizado cada miembro del equipo hacer click aquí: <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Documento de Registros</a></b></p><br>
+<p>⚠️ <b>Para acceder a un listado más detallado de los <em>Working Items</em>, <em>Tests</em> e Incidencias que ha realizado cada miembro del equipo hacer click aquí: <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Documento de Registros</a></b></p><br>
 
 <p>La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:</p>
 <ul>
