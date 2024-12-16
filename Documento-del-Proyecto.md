@@ -210,7 +210,5 @@ rosemary test
 <p>- Por último, se cierra la Issue en GitHub y se actualiza el documento de <a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE">Registros</a> marcando el WI como closed y rellenando con información y anotaciones sobre el desarrollo, en caso de haber encontrado algún problema u obstáculo también se deberá dejar constancia sobre el mismo y explicar qué decisiones se han tomado al respecto. 
 </p>
 
-<div class="markdown-heading"><h2 class="heading-element">Conclusiones y trabajo futuro</h2></div>
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las 
-mejoras que se proponen para el futuro (curso siguiente) y que no han 
-sido desarrolladas en el sistema que se entrega
+<div class="markdown-heading"><h2 class="heading-element">Conclusiones</h2></div>
+En este trabajo se ha aprendido a cómo gestionar los diferentes aspectos de un producto software mediante la colaboración y trabajo en equipo, definiendo previamente unos planes de gestión y políticas para el continuo desarrollo e implementación de mejoras para el sistema uvlhub pudiendo superar todas las adversidades presentadas sin problemas.
