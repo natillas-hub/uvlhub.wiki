@@ -19,4 +19,6 @@ equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto</h2></div>
 <li><a href="https://github.com/natillas-hub/uvlhub">Repositorio de código</a></li>
 <li><a href="https://natillashub.onrender.com/" rel="nofollow">Sistema desplegado</a></li>
 <li><a href="https://hdvirtual.us.es/discovirt/index.php/s/J9SqRFPyH3EjjNC" rel="nofollow">Acta fundacional</a></li>
+<li><a href="https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE" rel="nofollow">Registros del proyecto</a></li>
+<li><a href="https://hdvirtual.us.es/discovirt/index.php/s/PSkeSfeY85SGbgc" rel="nofollow">Video</a></li>
 </ul>
