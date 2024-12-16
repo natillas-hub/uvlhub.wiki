@@ -54,12 +54,42 @@ Durante el desarrollo del proyecto, se han realizado los siguientes Working Item
 
 Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la "Gestión de incidencias".</p>
 
-<div class="markdown-heading"><h2 class="heading-element">Descripción del sistema (1.500 palabras aproximadamente)</h2></div>
-<p>Se explicará el sistema desarrollado desde un punto de vista funcional y 
-arquitectónico. Se hará una descripción tanto funcional como técnica de 
-sus componentes y su relación con el resto de subsistemas. Habrá una 
-sección que enumere explícitamente cuáles son los cambios que se han 
-desarrollado para el proyecto.</p>
+<div class="markdown-heading"><h2 class="heading-element">Descripción del sistema</h2></div>
+<p>Este proyecto está creado mediante forking a partir del repositorio <a href="https://github.com/EGCETSII/uvlhub">uvlhub</a> ofrecido por la asignatura. Uvlhub es un servicio de almacenamiento de datasets de múltiples tipos con modelos de formato uvl, la web original además sube los datasets al servicio de Zenodo. Para más información básica del sistema se puede leer la <a href="https://docs.uvlhub.io">documentación oficial</a>.
+
+El código del proyecto está estructurado mediante diferentes módulos flask, cada uno posee sus propias rutas, servicios, repositorios, modelos de datos, tests... Entre todos los módulos existentes los más relevantes para el trabajo realizado en el proyecto son:
+- dataset
+- public
+- search
+- auth
+- profile
+- fakenodo
+
+Concretamente los working ítems seleccionados afectaron a:
+- Staging area: dataset
+- Advanced filtering: search
+- Create Fakenodo: fakenodo
+- Download all: dataset, public
+- Download in different formats: dataset
+- View user profile: dataset
+- Remember my password: auth, profile
+
+En general el proyecto no cambia mucho los modelos de las entidades originales, las modificaciones de las ya existentes son:
+- Profile: Ahora posee los atributos answer1, answer2 y answer3 para almacenar las preguntas de seguridad.
+
+Las nuevas entidades son:
+- Deposition: Entidad que guarda la información de un dataset subido a fakenodo, la información se almacena como un json.
+
+Los nuevas funcionalidades del sistema mediante la implementación de los working ítems son las siguientes:
+- Fakenodo: En lugar de subir los datasets a zenodo se subirán a fakenodo, lo cual consiste en crear una deposition del dataset.
+- Staging area: Permite subir datasets en modo borrador, editarlos mientras tanto y poder publicarlos en fakenodo en cualquier momento.
+- Advanced filtering: Permite filtrar la búsqueda de datasets por su número de productos (modelos) y características.
+- Download in different formats: Permite descargar los datasets en 4 formatos diferentes: uvl, dimacs, splot y glecone.
+- Download all: Permite descargar con un sólo botón todos los datasets publicados, se puede hacer en los 4 formatos anteriores.
+- View user profile: Permite ver un listado con todos los datasets publicados de un usuario.
+- Remember my password: Ofrece la opción de cambiar la contraseña estableciendo una serie de preguntas de seguridad fijas.
+
+Como dato interesante, se aprovechó el concepto de dataset desincronizado, el cual quedó en desuso con la implementación de fakenodo, para ser utilizado en su lugar como dataset en borrador.</p>
 
 <div class="markdown-heading"><h2 class="heading-element">Visión global del proceso de desarrollo</h2></div>
 <p>- Para añadir una nueva tarea al proyecto, previamente se realiza una reunión. Esta contará con todos los integrantes del proyecto si es para añadir un <em>Working Item</em> o, en su defecto, con algunos compañeros y el coordinador del proyecto si es para otra categoría (<em>tests</em>, <em>fixes</em> y documentos). En esta reunión, se evalúa la carga de trabajo y su prioridad y se le asigna a uno o dos compañeros según se piense mejor para las condiciones contextuales.</p>
@@ -173,7 +203,7 @@ flask run --host=0.0.0.0 --reload --debug
 <p>- Se accede a localhost:5000 y se comprueba manualmente que todo funciona, después, se vuelve a la primera terminal y ejecuta el siguiente comando, asegurándose así de que todos los tests funcionan como deberían.</p>
 
 ```
-rosemary test MODULO   # donde MODULO, es el módulo al que pertenezcan los tests
+rosemary test
 ```
 
 <p>- El compañero C vuelve a la pull request en GitHub, la marca como revisada y añade un comentario si lo encuentra necesario. Revisa que todo esté correcto y hacer merge de la pull request.</p>
