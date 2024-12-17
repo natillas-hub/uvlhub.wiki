@@ -36,7 +36,7 @@ Para la gestión del código, se idearon una [política de Issues](https://githu
 
 También se elaboró un [diario del equipo](https://github.com/natillas-hub/uvlhub/wiki/Diario-del-Equipo), en el que se describen las decisiones importantes y la información relevante de las reuniones del realizadas.
 
-Finalmente, se creó un documento de registros, en el que se incluye información relevante sobre los Working Items, como su nivel de prioridad, los asignados para dicho Working Item y notas del desarrollo. En este documento, también se incluye información sobre los tests realizados por cada uno de los miembros del grupo y sobre las incidencias ocurridas durante el desarrollo del proyecto.
+Finalmente, se creó un [documento de registros](https://hdvirtual.us.es/discovirt/index.php/s/iWc7jWZjEpzYRCE), en el que se incluye información relevante sobre los Working Items, como su nivel de prioridad, los asignados para dicho Working Item y notas del desarrollo. En este documento, también se incluye información sobre los tests realizados por cada uno de los miembros del grupo y sobre las incidencias ocurridas durante el desarrollo del proyecto.
 
 En cuanto a Integración Continua, además de los workflows originales, se añadió el workflow "Upload coverage test results to Coveralls". Este workflow se encarga de que cuando se realiza una pull request lanza todos los tests con pytest y sube los datos del coverage a coverall, mostrándonos además si ha subido o bajado.
 
