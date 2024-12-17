@@ -32,9 +32,9 @@ Primero, debemos hablar de la documentación relevante que se ha realizado para 
 
 Primero, se creó el Acta Fundacional, donde encontramos información relevante sobre el proyecto, como el nombre del proyecto, sus integrantes, el objetivo del mismo, los recursos utilizados y los acuerdos del equipo. Además, se define un apartado de gestión de conflictos por si los miembros del grupo no cumplen con su trabajo.
 
-Para la gestión del código, se idearon una política de Issues, una política de ramas, una política de revisión de pull requests y una política de commits. Además de esto, se contempló la gestión de cambios y la gestión de incidencias y se definieron brevemente los workflows usados para integración continua.
+Para la gestión del código, se idearon una [política de Issues](https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Issues), una [política de ramas](https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Ramas), una [política de revisión de pull requests](https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Pull-Requests) y una [política de commits](https://github.com/natillas-hub/uvlhub/wiki/Pol%C3%ADtica-de-Commits). Además de esto, se contempló la [gestión del cambio](https://github.com/natillas-hub/uvlhub/wiki/Gesti%C3%B3n-del-Cambio) y la [gestión de incidencias](https://github.com/natillas-hub/uvlhub/wiki/Gesti%C3%B3n-de-Incidencias) y se definieron brevemente los workflows usados para [integración continua](https://github.com/natillas-hub/uvlhub/wiki/Integraci%C3%B3n-Continua).
 
-También se elaboró un diario de grupo, en el que se describen las decisiones importantes y la información relevante de las reuniones del realizadas.
+También se elaboró un [diario del equipo](https://github.com/natillas-hub/uvlhub/wiki/Diario-del-Equipo), en el que se describen las decisiones importantes y la información relevante de las reuniones del realizadas.
 
 Finalmente, se creó un documento de registros, en el que se incluye información relevante sobre los Working Items, como su nivel de prioridad, los asignados para dicho Working Item y notas del desarrollo. En este documento, también se incluye información sobre los tests realizados por cada uno de los miembros del grupo y sobre las incidencias ocurridas durante el desarrollo del proyecto.
 
@@ -52,7 +52,7 @@ Durante el desarrollo del proyecto, se han realizado los siguientes Working Item
 - [View user profile](https://github.com/natillas-hub/uvlhub/issues/2)
 - [Remember my password](https://github.com/natillas-hub/uvlhub/issues/1)
 
-Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la "Gestión de incidencias".</p>
+Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la ["Gestión de incidencias"](https://github.com/natillas-hub/uvlhub/wiki/Gesti%C3%B3n-de-Incidencias).</p>
 
 <div class="markdown-heading"><h2 class="heading-element">Descripción del sistema</h2></div>
 <p>Este proyecto está creado mediante forking a partir del repositorio <a href="https://github.com/EGCETSII/uvlhub">uvlhub</a> ofrecido por la asignatura. Uvlhub es un servicio de almacenamiento de datasets de múltiples tipos con modelos de formato uvl, la web original además sube los datasets al servicio de Zenodo. Para más información básica del sistema se puede leer la <a href="https://docs.uvlhub.io">documentación oficial</a>.
