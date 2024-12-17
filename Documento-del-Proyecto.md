@@ -44,13 +44,13 @@ En cuanto a los workflows de despliegue y construcción, se crearon el de desple
 
 
 Durante el desarrollo del proyecto, se han realizado los siguientes Working Items:
-- Staging area
-- Advanced filtering
-- Create Fakenodo
-- Download all
-- Download in different formats
-- View user profile
-- Remember my password
+- [Staging area](https://github.com/natillas-hub/uvlhub/issues/7)
+- [Advanced filtering](https://github.com/natillas-hub/uvlhub/issues/6)
+- [Create Fakenodo](https://github.com/natillas-hub/uvlhub/issues/5)
+- [Download all](https://github.com/natillas-hub/uvlhub/issues/4)
+- [Download in different formats](https://github.com/natillas-hub/uvlhub/issues/3)
+- [View user profile](https://github.com/natillas-hub/uvlhub/issues/2)
+- [Remember my password](https://github.com/natillas-hub/uvlhub/issues/1)
 
 Además, para cada working item se realizaron tests unitarios, de carga y de interfaz. En el caso de que ocurriera un error durante el desarrollo de dicho Working Item, se seguía el proceso definido en la "Gestión de incidencias".</p>
 
